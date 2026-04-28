@@ -1,0 +1,6 @@
+Job Skills:
+python
+machine learning
+api
+git
+communication

@@ -1,0 +1,6 @@
+Interview Questions:
+- Explain python
+- Explain machine learning
+- Explain api
+- Explain git
+- Explain communication

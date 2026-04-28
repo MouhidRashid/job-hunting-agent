@@ -1,0 +1,4 @@
+- Machine learning is used for predictions
+- Git is used for version control
+- APIs connect different systems
+- Communication is important in interviews

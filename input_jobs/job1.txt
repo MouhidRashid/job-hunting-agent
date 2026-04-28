@@ -1,0 +1,2 @@
+We are hiring a Python developer. Skills required:
+Python, Machine Learning, APIs, Git, Communication.
