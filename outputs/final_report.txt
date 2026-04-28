@@ -1,0 +1,44 @@
+JOB ANALYSIS
+------------
+python
+machine learning
+api
+git
+communication
+
+
+SKILL GAP REPORT
+----------------
+Matched Skills: ['python', 'git']
+Missing Skills: ['machine learning', 'api', 'communication']
+Match Score: 40%
+
+
+RESUME TAILORING SUGGESTIONS:
+machine learning
+api
+communication
+
+INTERVIEW QUESTIONS
+-------------------
+- Explain python
+- Where have you used python?
+- Explain machine learning
+- Where have you used machine learning?
+- Explain api
+- Where have you used api?
+- Explain git
+- Where have you used git?
+- Explain communication
+- Where have you used communication?
+
+HR QUESTIONS:
+- Tell me about yourself
+- Why this role?
+- What are your strengths?
+- Why should we hire you?
+
+
+APPLICATION REMINDERS
+----------------------
+APP-001 -> Apply for AI Intern at ABC Tech

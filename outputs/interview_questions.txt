@@ -1,0 +1,18 @@
+INTERVIEW QUESTIONS
+-------------------
+- Explain python
+- Where have you used python?
+- Explain machine learning
+- Where have you used machine learning?
+- Explain api
+- Where have you used api?
+- Explain git
+- Where have you used git?
+- Explain communication
+- Where have you used communication?
+
+HR QUESTIONS:
+- Tell me about yourself
+- Why this role?
+- What are your strengths?
+- Why should we hire you?

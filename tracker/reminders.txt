@@ -1,2 +1,3 @@
-Reminders:
-APP-001: Apply for AI Intern at ABC Tech
+APPLICATION REMINDERS
+----------------------
+APP-001 -> Apply for AI Intern at ABC Tech

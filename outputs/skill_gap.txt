@@ -1,3 +1,6 @@
-Matched: ['python', 'git']
-Missing: ['machine learning', 'api', 'communication']
-Score: 40%
+
+SKILL GAP REPORT
+----------------
+Matched Skills: ['python', 'git']
+Missing Skills: ['machine learning', 'api', 'communication']
+Match Score: 40%
